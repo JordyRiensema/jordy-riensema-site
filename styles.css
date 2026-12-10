@@ -5,7 +5,6 @@
   --cream: #f3ede4;
   --white: #fffdfa;
   --line: rgba(25, 21, 18, 0.18);
-  --sans: "DM Sans", Arial, sans-serif;
   --mono: "DM Mono", monospace;
   --display: "Bebas Neue", Impact, sans-serif;
   --serif: "Playfair Display", Georgia, serif;
@@ -24,7 +23,6 @@ body {
   overflow-x: hidden;
   background: var(--cream);
   color: var(--black);
-  font-family: var(--sans);
 }
 
 a {
@@ -39,7 +37,7 @@ img {
   object-fit: cover;
 }
 
-.site-header {
+.header {
   position: absolute;
   z-index: 10;
   top: 0;
@@ -52,31 +50,27 @@ img {
   color: var(--cream);
 }
 
-.brand {
+.logo {
   font: italic 2rem/1 var(--serif);
 }
 
-.site-nav {
-  display: flex;
-  gap: 1.8rem;
-  font: 0.7rem var(--mono);
+.header-contact {
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 0.35rem;
+  font: 0.66rem var(--mono);
   letter-spacing: 0.1em;
+  transition: color 0.2s ease;
 }
 
-.site-nav a,
-.site-footer a {
-  transition: color 0.2s ease, opacity 0.2s ease;
-}
-
-.site-nav a:hover,
-.site-footer a:hover {
+.header-contact:hover,
+.header-contact:focus-visible {
   color: var(--orange);
 }
 
 .hero {
   display: grid;
   min-height: 100svh;
-  grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
+  grid-template-columns: 0.95fr 1.05fr;
   overflow: hidden;
   background: var(--black);
   color: var(--cream);
@@ -86,185 +80,139 @@ img {
   position: relative;
   display: flex;
   min-height: 100svh;
-  flex-direction: column;
-  justify-content: center;
-  padding: 9rem 4vw 3rem 8vw;
+  align-items: center;
+  padding: 8rem 4vw 3rem 8vw;
 }
 
 .hero-copy::before {
   position: absolute;
-  top: -27vw;
-  left: -22vw;
-  width: 66vw;
+  top: -25vw;
+  left: -21vw;
+  width: 68vw;
   aspect-ratio: 1;
-  border: 1px solid rgba(243, 237, 228, 0.16);
+  border: 1px solid rgba(243, 237, 228, 0.15);
   border-radius: 50%;
   content: "";
 }
 
-.eyebrow {
-  position: relative;
-  z-index: 1;
-  margin: 0 0 1.4rem;
-  font: 0.68rem/1.5 var(--mono);
-  letter-spacing: 0.11em;
-}
-
-.hero h1,
-.live h2,
-.contact h2 {
+.hero h1 {
   position: relative;
   z-index: 1;
   margin: 0;
-  font: 400 clamp(6rem, 11vw, 13rem) / 0.76 var(--display);
+  font: 400 clamp(6.5rem, 12vw, 14rem) / 0.74 var(--display);
   letter-spacing: -0.02em;
+  animation: fade-up 0.9s cubic-bezier(.16, 1, .3, 1) both;
 }
 
 .hero h1 span,
-.live h2 em,
-.contact h2 em {
+.contact h2 span {
   font-family: var(--serif);
-  font-size: 0.79em;
+  font-size: 0.78em;
   font-style: italic;
   font-weight: 500;
 }
 
-.hero-roles {
-  position: relative;
-  z-index: 1;
-  max-width: 20rem;
-  margin: auto 0 0;
-  font: 0.63rem/1.55 var(--mono);
-  letter-spacing: 0.06em;
-}
-
-.hero-image {
+.hero-photo {
   position: relative;
   min-height: 100svh;
   overflow: hidden;
-  animation: image-in 1.1s cubic-bezier(.16, 1, .3, 1) both;
+  animation: photo-in 1.1s cubic-bezier(.16, 1, .3, 1) both;
 }
 
-.hero-image::after {
+.hero-photo::after {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(25, 21, 18, 0.22), transparent 38%);
+  background: linear-gradient(90deg, rgba(25, 21, 18, 0.24), transparent 40%);
   content: "";
 }
 
-.hero-image img {
+.hero-photo img {
   object-position: 50% 16%;
 }
 
-.hero-monogram {
+.hero-photo span {
   position: absolute;
   z-index: 2;
-  right: -0.08em;
-  bottom: -0.17em;
+  right: -0.07em;
+  bottom: -0.16em;
   color: var(--orange);
-  font: italic clamp(12rem, 27vw, 29rem) / 0.68 var(--serif);
+  font: italic clamp(13rem, 28vw, 30rem) / 0.67 var(--serif);
 }
 
-.disciplines {
+.work {
   background: var(--white);
 }
 
-.discipline {
+.work-link {
   position: relative;
-  display: grid;
-  min-height: 16rem;
-  grid-template-columns: 6rem 1fr;
-  gap: 2rem;
+  display: flex;
+  min-height: 15rem;
   align-items: center;
-  padding: 2.5rem 8vw;
+  padding: 2rem 8vw;
   overflow: hidden;
   border-bottom: 1px solid var(--line);
 }
 
-.discipline::before {
+.work-link::before {
   position: absolute;
-  z-index: 0;
   inset: 0;
   background: var(--black);
   content: "";
   transform: translateX(-101%);
-  transition: transform 0.5s cubic-bezier(.16, 1, .3, 1);
+  transition: transform 0.45s cubic-bezier(.16, 1, .3, 1);
 }
 
-.discipline:hover::before,
-.discipline:focus-visible::before {
+.work-link:hover::before,
+.work-link:focus-visible::before {
   transform: translateX(0);
 }
 
-.discipline > * {
+.work-link span {
   position: relative;
   z-index: 1;
+  font: 400 clamp(4rem, 8vw, 9rem) / 0.79 var(--display);
+  letter-spacing: -0.015em;
   transition: color 0.3s ease;
 }
 
-.discipline:hover > *,
-.discipline:focus-visible > * {
+.work-link:hover span,
+.work-link:focus-visible span {
   color: var(--cream);
 }
 
-.discipline > span {
-  align-self: start;
-  padding-top: 0.55rem;
-  color: var(--brown);
-  font: 0.64rem var(--mono);
-}
-
-.discipline h2 {
-  margin: 0;
-  font: 400 clamp(3.2rem, 6vw, 7rem) / 0.82 var(--display);
-  letter-spacing: -0.015em;
-}
-
-.discipline p {
-  margin: 1rem 0 0;
-  font: 1.05rem/1.45 var(--serif);
-  font-style: italic;
-}
-
-.live {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 8vw;
+.video-section {
+  display: flex;
+  min-height: 48rem;
   align-items: center;
-  padding: clamp(6rem, 11vw, 11rem) 12vw;
+  justify-content: center;
+  padding: 7rem 1.5rem;
   background: var(--cream);
 }
 
-.live h2 {
-  font-size: clamp(5rem, 10vw, 11rem);
-}
-
-.short {
-  position: relative;
-  justify-self: end;
+.video {
   display: block;
   width: min(100%, 22rem);
   aspect-ratio: 9 / 16;
   overflow: hidden;
   background: var(--brown);
-  box-shadow: 1.1rem 1.1rem 0 var(--orange);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 1.2rem 1.2rem 0 var(--orange);
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
 }
 
-.short:hover,
-.short:focus-visible {
-  box-shadow: 0.65rem 0.65rem 0 var(--orange);
+.video:hover,
+.video:focus-visible {
+  box-shadow: 0.75rem 0.75rem 0 var(--orange);
   transform: translate(0.35rem, 0.35rem);
 }
 
-.short iframe {
+.video iframe {
   width: 100%;
   height: 100%;
   border: 0;
   pointer-events: none;
 }
 
-.gallery {
+.photos {
   position: relative;
   display: grid;
   grid-template-columns: 1.25fr 0.75fr;
@@ -275,40 +223,40 @@ img {
   background: var(--black);
 }
 
-.gallery-stage {
+.photo-stage {
   position: relative;
   z-index: 2;
   aspect-ratio: 16 / 10;
 }
 
-.gallery-stage img {
+.photo-stage img {
   object-position: center;
 }
 
-.gallery-ceremony {
+.photo-ceremony {
   position: relative;
   z-index: 2;
   width: 80%;
   aspect-ratio: 3 / 4;
 }
 
-.gallery-ceremony img {
+.photo-ceremony img {
   object-position: 48% 22%;
 }
 
-.gallery-monogram {
+.photo-mark {
   position: absolute;
   z-index: 1;
-  top: -0.17em;
+  top: -0.18em;
   left: 39%;
   color: var(--orange);
-  font: italic clamp(18rem, 40vw, 45rem) / 0.68 var(--serif);
+  font: italic clamp(18rem, 40vw, 45rem) / 0.67 var(--serif);
 }
 
 .contact {
   position: relative;
   display: flex;
-  min-height: 44rem;
+  min-height: 45rem;
   flex-direction: column;
   justify-content: center;
   padding: clamp(6rem, 11vw, 11rem) 8vw;
@@ -318,7 +266,11 @@ img {
 }
 
 .contact h2 {
-  font-size: clamp(7rem, 15vw, 17rem);
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  font: 400 clamp(7rem, 15vw, 17rem) / 0.75 var(--display);
+  letter-spacing: -0.02em;
 }
 
 .contact-links {
@@ -333,7 +285,7 @@ img {
 .contact-links a {
   border-bottom: 1px solid currentColor;
   padding-bottom: 0.5rem;
-  font: 0.76rem var(--mono);
+  font: 0.75rem var(--mono);
   letter-spacing: 0.08em;
   transition: color 0.2s ease, transform 0.2s ease;
 }
@@ -344,29 +296,50 @@ img {
   transform: translateX(0.35rem);
 }
 
-.contact-monogram {
+.contact-mark {
   position: absolute;
   right: -0.08em;
   bottom: -0.2em;
   color: rgba(243, 237, 228, 0.11);
-  font: italic clamp(23rem, 53vw, 59rem) / 0.68 var(--serif);
+  font: italic clamp(23rem, 53vw, 59rem) / 0.67 var(--serif);
 }
 
-.site-footer {
+.footer {
   display: grid;
   grid-template-columns: 1.5fr 0.5fr 1fr 1fr;
   gap: 1rem;
   padding: 1.7rem 4vw;
   background: var(--black);
   color: var(--cream);
-  font: 0.62rem var(--mono);
+  font: 0.61rem var(--mono);
   letter-spacing: 0.06em;
 }
 
-@keyframes image-in {
+.footer a {
+  transition: color 0.2s ease;
+}
+
+.footer a:hover,
+.footer a:focus-visible {
+  color: var(--orange);
+}
+
+@keyframes fade-up {
   from {
     opacity: 0;
-    transform: scale(1.035);
+    transform: translateY(1.5rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes photo-in {
+  from {
+    opacity: 0;
+    transform: scale(1.025);
   }
 
   to {
@@ -376,13 +349,12 @@ img {
 }
 
 @media (max-width: 760px) {
-  .site-header {
+  .header {
     padding: 1.35rem 1.25rem;
   }
 
-  .site-nav {
-    gap: 1.1rem;
-    font-size: 0.61rem;
+  .header-contact {
+    font-size: 0.59rem;
   }
 
   .hero {
@@ -392,92 +364,68 @@ img {
   }
 
   .hero-copy {
-    min-height: 32rem;
+    min-height: 31rem;
     padding: 8rem 1.5rem 2rem;
   }
 
   .hero-copy::before {
-    top: -35vw;
+    top: -40vw;
     left: -38vw;
     width: 120vw;
   }
 
   .hero h1 {
-    font-size: clamp(5.4rem, 25vw, 8rem);
+    font-size: clamp(5.5rem, 25vw, 8.2rem);
   }
 
-  .hero-roles {
-    margin-top: 3rem;
-    font-size: 0.57rem;
-  }
-
-  .hero-image {
+  .hero-photo {
     min-height: auto;
     aspect-ratio: 4 / 5;
   }
 
-  .hero-image img {
+  .hero-photo img {
     object-position: 50% 16%;
   }
 
-  .hero-monogram {
+  .hero-photo span {
     font-size: 14rem;
   }
 
-  .discipline {
-    grid-template-columns: 3rem 1fr;
-    gap: 0.65rem;
-    min-height: 12.5rem;
-    padding: 1.7rem 1.5rem;
+  .work-link {
+    min-height: 11.5rem;
+    padding: 1.75rem 1.5rem;
   }
 
-  .discipline > span {
-    padding-top: 0.35rem;
-    font-size: 0.56rem;
+  .work-link span {
+    font-size: clamp(3.4rem, 15vw, 5rem);
   }
 
-  .discipline h2 {
-    font-size: clamp(2.9rem, 13vw, 4.5rem);
-  }
-
-  .discipline p {
-    max-width: 16rem;
-    margin-top: 0.75rem;
-    font-size: 0.94rem;
-  }
-
-  .live {
-    display: block;
+  .video-section {
+    min-height: auto;
     padding: 5rem 1.5rem;
   }
 
-  .live h2 {
-    font-size: clamp(5.1rem, 22vw, 7rem);
-  }
-
-  .short {
+  .video {
     width: 82%;
-    margin-top: 3.5rem;
-    margin-left: auto;
     box-shadow: 0.8rem 0.8rem 0 var(--orange);
   }
 
-  .gallery {
+  .photos {
     display: block;
     padding: 2rem 1.5rem 5rem;
   }
 
-  .gallery-stage {
+  .photo-stage {
     aspect-ratio: 4 / 3;
   }
 
-  .gallery-ceremony {
+  .photo-ceremony {
     width: 68%;
     margin-top: 3rem;
     margin-left: auto;
   }
 
-  .gallery-monogram {
+  .photo-mark {
     top: 16%;
     left: -0.08em;
     font-size: 18rem;
@@ -495,15 +443,15 @@ img {
   .contact-links {
     flex-direction: column;
     align-items: flex-start;
-    gap: 1.3rem;
+    gap: 1.25rem;
     margin-top: 2.5rem;
   }
 
-  .site-footer {
+  .footer {
     grid-template-columns: 1fr 1fr;
     padding: 1.5rem;
     row-gap: 1.25rem;
-    font-size: 0.54rem;
+    font-size: 0.53rem;
   }
 }
 
