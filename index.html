@@ -3,109 +3,82 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Jordy Riensema — stand-up comedian, dagvoorzitter en trouwambtenaar.">
+  <meta name="description" content="Jordy Riensema">
   <title>Jordy Riensema</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="Naar boven">JR.</a>
-
-    <nav class="site-nav" aria-label="Hoofdnavigatie">
-      <a href="#werk">WERK</a>
-      <a href="#contact">CONTACT</a>
-    </nav>
+  <header class="header">
+    <a class="logo" href="#top" aria-label="Naar boven">JR.</a>
+    <a class="mail-link header-contact" href="#contact">CONTACT</a>
   </header>
 
   <main id="top">
-    <section class="hero" aria-labelledby="hero-title">
+    <section class="hero" aria-labelledby="name">
       <div class="hero-copy">
-        <p class="eyebrow">COMEDY · HOSTING · CEREMONIES</p>
-
-        <h1 id="hero-title">
+        <h1 id="name">
           JORDY<br>
           <span>RIENSEMA.</span>
         </h1>
-
-        <p class="hero-roles">
-          STAND-UP COMEDIAN · DAGVOORZITTER · TROUWAMBTENAAR
-        </p>
       </div>
 
-      <div class="hero-image">
+      <div class="hero-photo">
         <img
           src="jordy-portret.jpg"
           alt="Portret van Jordy Riensema"
           fetchpriority="high"
         >
-        <span class="hero-monogram" aria-hidden="true">J.</span>
+        <span aria-hidden="true">J.</span>
       </div>
     </section>
 
-    <section class="disciplines" id="werk" aria-label="Werk">
-      <a class="discipline mail-link" href="#">
-        <span>01</span>
-        <div>
-          <h2>STAND-UP<br>COMEDY</h2>
-          <p>Voor avonden waarop een microfoon niet genoeg is.</p>
-        </div>
+    <section class="work" aria-label="Werk">
+      <a class="mail-link work-link" href="#">
+        <span>STAND-UP<br>COMEDY</span>
       </a>
 
-      <a class="discipline mail-link" href="#">
-        <span>02</span>
-        <div>
-          <h2>DAGVOORZITTER</h2>
-          <p>Voor programma’s die iemand nodig hebben aan het stuur.</p>
-        </div>
+      <a class="mail-link work-link" href="#">
+        <span>DAGVOORZITTER</span>
       </a>
 
-      <a class="discipline mail-link" href="#">
-        <span>03</span>
-        <div>
-          <h2>CEREMONIES</h2>
-          <p>Voor verhalen die beter klinken als ze hardop worden verteld.</p>
-        </div>
+      <a class="mail-link work-link" href="#">
+        <span>BRUILOFTEN</span>
       </a>
     </section>
 
-    <section class="live" aria-labelledby="live-title">
-      <div class="live-copy">
-        <p class="eyebrow">LIVE</p>
-        <h2 id="live-title">JORDY,<br><em>LIVE.</em></h2>
-      </div>
-
+    <section class="video-section" aria-label="Video">
       <a
-        class="short"
+        class="video"
         href="https://youtube.com/shorts/uxFbCLT_5jk"
         target="_blank"
         rel="noopener"
-        aria-label="Bekijk Jordy Riensema live op YouTube"
+        aria-label="Bekijk Jordy Riensema op YouTube"
       >
         <iframe
           src="https://www.youtube-nocookie.com/embed/uxFbCLT_5jk?autoplay=1&mute=1&loop=1&playlist=uxFbCLT_5jk&playsinline=1&controls=0&rel=0&modestbranding=1"
-          title="Jordy Riensema live op YouTube"
+          title="Jordy Riensema op YouTube"
           allow="autoplay; encrypted-media; picture-in-picture"
           loading="lazy">
         </iframe>
       </a>
     </section>
 
-    <section class="gallery" aria-label="Foto's van Jordy Riensema">
-      <div class="gallery-stage">
+    <section class="photos" aria-label="Foto's van Jordy Riensema">
+      <div class="photo-stage">
         <img
           src="jordy-podium.jpg"
-          alt="Jordy Riensema tijdens een optreden"
+          alt="Jordy Riensema op het podium"
           loading="lazy"
         >
       </div>
 
-      <div class="gallery-ceremony">
+      <div class="photo-ceremony">
         <img
           src="jordy-toga.jpg"
           alt="Jordy Riensema als trouwambtenaar"
@@ -113,29 +86,29 @@
         >
       </div>
 
-      <span class="gallery-monogram" aria-hidden="true">J.</span>
+      <span class="photo-mark" aria-hidden="true">J.</span>
     </section>
 
     <section class="contact" id="contact" aria-labelledby="contact-title">
-      <div class="contact-copy">
-        <p class="eyebrow">BOEKINGEN</p>
-        <h2 id="contact-title">BOEK<br><em>JORDY.</em></h2>
-      </div>
+      <h2 id="contact-title">
+        BOEK<br>
+        <span>JORDY.</span>
+      </h2>
 
       <div class="contact-links">
         <a class="mail-link" href="#">STUUR EEN BERICHT</a>
         <a href="tel:+31611761993">06 1176 1993</a>
       </div>
 
-      <span class="contact-monogram" aria-hidden="true">J.</span>
+      <span class="contact-mark" aria-hidden="true">J.</span>
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="footer">
     <span>JORDY RIENSEMA</span>
     <span>© 2026</span>
     <a href="https://www.instagram.com/jordyriensema/" target="_blank" rel="noopener">INSTAGRAM</a>
-    <a href="#top">NAAR BOVEN</a>
+    <a href="#top">BOVEN</a>
   </footer>
 
   <script>
