@@ -3,389 +3,146 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Jordy Riensema. Comedian, host en trouwambtenaar.">
-  <title>Jordy Riensema — Onnodig goed.</title>
+  <meta name="description" content="Jordy Riensema — stand-up comedian, dagvoorzitter en trouwambtenaar.">
+  <title>Jordy Riensema</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-  <div class="intro" id="intro" aria-hidden="true">
-    <div class="intro-light"></div>
-    <span class="intro-j">J.</span>
-    <p>JORDY RIENSEMA</p>
-    <button id="skip-intro" type="button">SKIP DE OPBOUW ↗</button>
-  </div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Naar boven">JR.</a>
 
-  <header class="header">
-    <a class="logo" href="#top" aria-label="Naar boven">JR.</a>
-
-    <nav class="nav" aria-label="Navigatie">
-      <a href="#speellijst">SPEELLIJST</a>
-      <a class="mail-link nav-book" href="#">BOEK JORDY ↗</a>
+    <nav class="site-nav" aria-label="Hoofdnavigatie">
+      <a href="#werk">WERK</a>
+      <a href="#contact">CONTACT</a>
     </nav>
   </header>
 
   <main id="top">
-    <section class="hero">
+    <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow">COMEDY · HOSTING · CEREMONIES</p>
 
-        <h1>
+        <h1 id="hero-title">
           JORDY<br>
           <span>RIENSEMA.</span>
         </h1>
 
-        <p class="hero-line">
-          Rustig maar.<br>
-          Ik ben er al.
+        <p class="hero-roles">
+          STAND-UP COMEDIAN · DAGVOORZITTER · TROUWAMBTENAAR
         </p>
-
-        <div class="hero-fact">
-          <span>FEIT #01</span>
-          <p>Niet voor iedereen.<br>Wel voor allemaal.</p>
-        </div>
       </div>
 
       <div class="hero-image">
-        <img src="jordy-portret.jpg" alt="Portret van comedian Jordy Riensema">
-        <span class="hero-j" aria-hidden="true">J.</span>
-        <span class="hero-label">KOMT GOED.<br>ZELFS WANNEER HET ONMOGELIJK LIJKT.</span>
+        <img
+          src="jordy-portret.jpg"
+          alt="Portret van Jordy Riensema"
+          fetchpriority="high"
+        >
+        <span class="hero-monogram" aria-hidden="true">J.</span>
       </div>
     </section>
 
-    <section class="ticker" aria-label="Jordy Riensema in drie woorden">
-      <div class="ticker-track">
-        <span>COMEDIAN</span>
-        <i>✳</i>
-        <span>DAGVOORZITTER</span>
-        <i>✳</i>
-        <span>TROUWAMBTENAAR</span>
-        <i>✳</i>
-        <span>ONGEVRAAGD ADVIES</span>
-        <i>✳</i>
-        <span>COMEDIAN</span>
-        <i>✳</i>
-        <span>DAGVOORZITTER</span>
-        <i>✳</i>
-        <span>TROUWAMBTENAAR</span>
-        <i>✳</i>
-      </div>
-    </section>
-
-    <section class="services">
-      <a class="service mail-link" href="#">
-        <span class="service-number">01</span>
-        <h2>STAND-UP<br>COMEDY</h2>
-        <b>↗</b>
-      </a>
-
-      <a class="service mail-link" href="#">
-        <span class="service-number">02</span>
-        <h2>HOST /<br>DAGVOORZITTER</h2>
-        <b>↗</b>
-      </a>
-
-      <a class="service mail-link" href="#">
-        <span class="service-number">03</span>
-        <h2>CEREMONIES<br>MET KARAKTER</h2>
-        <b>↗</b>
-      </a>
-    </section>
-
-    <section class="bio">
-      <div class="bio-side">WIE IS DIT EIGENLIJK</div>
-
-      <div class="bio-main">
-        <p class="eyebrow">EEN KORTE BIO. HIJ HEEFT OOK NOG ANDERE DINGEN TE DOEN.</p>
-
-        <h2>
-          EEN MAN<br>
-          MET <em>OORDELEN.</em>
-        </h2>
-
-        <p>
-          Jordy Riensema is comedian, host en trouwambtenaar. Een jonge vader van drie die precies weet hoe iedereen alles moet doen. Behalve hijzelf. Op het podium combineert hij scherpe observaties, timing en een bewonderenswaardig gebrek aan twijfel. Net wanneer je denkt dat je hem snapt is hij zichzelf kwijt. Bijzonder knap.
-        </p>
-      </div>
-
-      <div class="bio-badge">
-        <span>DOOR JORDY</span>
-        <strong>GOEDGEKEURD</strong>
-        <span>SINDS ALTIJD</span>
-      </div>
-    </section>
-
-    <section class="manifesto">
-      <div class="manifesto-copy">
-        <p class="eyebrow">OUDERSCHAPSADVIES. GRATIS. ONGEVRAAGD.</p>
-
-        <h2>
-          OPVOEDING TIPS?<br>
-        </h2>
-
-        <p>
-          GEEF ZE AF EN TOE WAT TE VRETEN.<br>
-        </p>
-      </div>
-
-      <span class="manifesto-j" aria-hidden="true">!</span>
-      <span class="manifesto-orb" aria-hidden="true"></span>
-    </section>
-
-    <section class="testimonials">
-      <div class="testimonials-head">
-        <p class="eyebrow">ECHTE REACTIES. WAARSCHIJNLIJK.</p>
-        <h2>
-          MENSEN<br>
-          <em>PRATEN.</em>
-        </h2>
-      </div>
-
-      <div class="quotes">
-        <figure class="quote quote-black">
-          <blockquote>“Zijn show was heel spannend, ik denk dat hij me wel een half uur strak in de ogen heeft aangekeken zonder pauze.”</blockquote>
-          <figcaption>— Iemand die vooraf twijfelde</figcaption>
-        </figure>
-
-        <figure class="quote quote-orange">
-          <blockquote>“Mijn partner heeft voor het eerst gelachen sinds de scheiding. Het waren 14 barre jaren.”</blockquote>
-          <figcaption>— Bezoeker, vermoedelijk bewust</figcaption>
-        </figure>
-
-        <figure class="quote quote-white">
-          <blockquote>“Hij is heel goed. Zeg hem dat vooral niet. Dat heeft zijn schoolcarriëre ook geen goed gedaan.”</blockquote>
-          <figcaption>— Zijn moeder, voorzichtig</figcaption>
-        </figure>
-
-        <div class="quote-sticker">
-          <span>100%</span>
-          <strong>TEVREDEN</strong>
-          <small>VOLGENS ZICHZELF</small>
+    <section class="disciplines" id="werk" aria-label="Werk">
+      <a class="discipline mail-link" href="#">
+        <span>01</span>
+        <div>
+          <h2>STAND-UP<br>COMEDY</h2>
+          <p>Voor avonden waarop een microfoon niet genoeg is.</p>
         </div>
-      </div>
+      </a>
+
+      <a class="discipline mail-link" href="#">
+        <span>02</span>
+        <div>
+          <h2>DAGVOORZITTER</h2>
+          <p>Voor programma’s die iemand nodig hebben aan het stuur.</p>
+        </div>
+      </a>
+
+      <a class="discipline mail-link" href="#">
+        <span>03</span>
+        <div>
+          <h2>CEREMONIES</h2>
+          <p>Voor verhalen die beter klinken als ze hardop worden verteld.</p>
+        </div>
+      </a>
     </section>
 
-    <section class="short-section">
-      <div class="short-copy">
-        <p class="eyebrow">BEWEGEND BEWIJS</p>
-
-        <h2>
-          LIVE.<br>
-          ZONDER<br>
-          <em>OEFENING.</em>
-        </h2>
-
-        <p>
-          Hij noemt het spontaniteit.<br>
-          Anderen noemen het risico. Samen: Spontanico. 
-        </p>
+    <section class="live" aria-labelledby="live-title">
+      <div class="live-copy">
+        <p class="eyebrow">LIVE</p>
+        <h2 id="live-title">JORDY,<br><em>LIVE.</em></h2>
       </div>
 
-      <a class="short-video" href="https://youtube.com/shorts/uxFbCLT_5jk" target="_blank" rel="noopener" aria-label="Bekijk Jordy op YouTube">
+      <a
+        class="short"
+        href="https://youtube.com/shorts/uxFbCLT_5jk"
+        target="_blank"
+        rel="noopener"
+        aria-label="Bekijk Jordy Riensema live op YouTube"
+      >
         <iframe
           src="https://www.youtube-nocookie.com/embed/uxFbCLT_5jk?autoplay=1&mute=1&loop=1&playlist=uxFbCLT_5jk&playsinline=1&controls=0&rel=0&modestbranding=1"
-          title="Jordy Riensema live"
+          title="Jordy Riensema live op YouTube"
           allow="autoplay; encrypted-media; picture-in-picture"
           loading="lazy">
         </iframe>
-        <span>KIJK MET GELUID, DOE DAN. ↗</span>
       </a>
     </section>
 
-    <section class="ceremonies">
-      <div class="ceremonies-photo">
-        <img src="jordy-toga.jpg" alt="Jordy Riensema als trouwambtenaar">
-        <span aria-hidden="true">J.</span>
+    <section class="gallery" aria-label="Foto's van Jordy Riensema">
+      <div class="gallery-stage">
+        <img
+          src="jordy-podium.jpg"
+          alt="Jordy Riensema tijdens een optreden"
+          loading="lazy"
+        >
       </div>
 
-      <div class="ceremonies-copy">
-        <p class="eyebrow">TROUWAMBTENAAR. GEEN GRAP.</p>
-
-        <h2>
-          JA.<br>
-          EN OOK<br>
-          <em>IK WIL</em>
-        </h2>
-
-        <p>
-          Jordy maakt persoonlijke ceremonies met humor, timing en aandacht. Niet overdreven zoet, wel oprecht. Een verhaal dat bij jullie past, en dat mensen onthouden. Op maat uiteraard. Als goede muziek.
-        </p>
-
-        <a class="mail-link text-link" href="#">VERTEL HET VERHAAL ↗</a>
-
-        <span class="ceremonies-note">
-          Huilt zelden.<br>
-          Behalve bij een goede speech. Of na een aflevering Paw Patrol.
-        </span>
+      <div class="gallery-ceremony">
+        <img
+          src="jordy-toga.jpg"
+          alt="Jordy Riensema als trouwambtenaar"
+          loading="lazy"
+        >
       </div>
+
+      <span class="gallery-monogram" aria-hidden="true">J.</span>
     </section>
 
-    <section class="shows" id="speellijst">
-      <div class="shows-intro">
-        <p class="eyebrow">VERSCHIJNINGEN WAAR JE LATER OVER KUNT OPSCHEPPEN</p>
-
-        <h2>
-          SPEEL<br>
-          <em>LIJST.</em>
-        </h2>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-copy">
+        <p class="eyebrow">BOEKINGEN</p>
+        <h2 id="contact-title">BOEK<br><em>JORDY.</em></h2>
       </div>
-
-      <div class="show-list">
-        <article class="show">
-          <time datetime="2026-11-19">19<span>NOV</span></time>
-          <div>
-            <h3>THE FLOOR IS YOURS</h3>
-            <p>Café Caat · Leidse Schouwburg · Leiden</p>
-          </div>
-          <span>INFO VOLGT</span>
-        </article>
-
-        <article class="show">
-          <time datetime="2026-11-20">20<span>NOV</span></time>
-          <div>
-            <h3>MC PUNCHER HAARLEM</h3>
-            <p>Jopenkerk · Haarlem</p>
-          </div>
-          <span>INFO VOLGT</span>
-        </article>
-
-        <article class="show">
-          <time datetime="2026-11-23">23<span>NOV</span></time>
-          <div>
-            <h3>COMEDY TALENT AWARD</h3>
-            <p>Voorronde · Comedyhuis · Utrecht</p>
-          </div>
-          <a href="https://www.lifester.co/events/comedy-talent-award-voorronde-10-1r6xpu7qlbe" target="_blank" rel="noopener">TICKETS ↗</a>
-        </article>
-
-        <article class="show">
-          <time datetime="2026-11-26">26<span>NOV</span></time>
-          <div>
-            <h3>TO BE CONFIRMED</h3>
-            <p>Exacte informatie volgt</p>
-          </div>
-          <span>INFO VOLGT</span>
-        </article>
-
-        <article class="show">
-          <time datetime="2026-11-27">27<span>NOV</span></time>
-          <div>
-            <h3>MC PUNCHER HAARLEM</h3>
-            <p>Jopenkerk · Haarlem</p>
-          </div>
-          <span>INFO VOLGT</span>
-        </article>
-
-        <article class="show">
-          <time datetime="2026-12-06">06<span>DEC</span></time>
-          <div>
-            <h3>HAARLEM</h3>
-            <p>Exacte informatie volgt</p>
-          </div>
-          <span>INFO VOLGT</span>
-        </article>
-
-        <article class="show">
-          <time datetime="2026-12-08">08<span>DEC</span></time>
-          <div>
-            <h3>DEN HAAG LACHT</h3>
-            <p>Theater Dakota · Den Haag</p>
-          </div>
-          <span>INFO VOLGT</span>
-        </article>
-
-        <article class="show">
-          <time datetime="2026-12-10">10<span>DEC</span></time>
-          <div>
-            <h3>TO BE CONFIRMED</h3>
-            <p>Exacte informatie volgt</p>
-          </div>
-          <span>INFO VOLGT</span>
-        </article>
-
-        <article class="show">
-          <time datetime="2026-12-11">11<span>DEC</span></time>
-          <div>
-            <h3>PUNCHER HAARLEM</h3>
-            <p>Jopenkerk · Haarlem</p>
-          </div>
-          <span>INFO VOLGT</span>
-        </article>
-
-        <article class="show">
-          <time datetime="2026-12-18">18<span>DEC</span></time>
-          <div>
-            <h3>HOORN LACHT</h3>
-            <p>Theater Het Pakhuis · Hoorn</p>
-          </div>
-          <span>INFO VOLGT</span>
-        </article>
-      </div>
-    </section>
-
-    <section class="gallery">
-      <div class="gallery-wide">
-        <img src="jordy-2.jpg" alt="Jordy Riensema op het podium">
-      </div>
-
-      <div class="gallery-tall">
-        <img src="jordy-4.jpg" alt="Jordy Riensema in pak">
-      </div>
-
-      <span class="gallery-j" aria-hidden="true">J.</span>
-      <span class="gallery-note">KUNSTENAAR.<br>VOLGENS EIGEN ZEGGEN.</span>
-    </section>
-
-    <section class="contact">
-      <p class="eyebrow">JOUW PODIUM. ZIJN PROBLEEM.</p>
-
-      <h2>
-        ZEG HET<br>
-        <em>MAAR.</em>
-      </h2>
-
-      <p>
-        Voor comedy, hosting, ceremonies<br>
-        of een opvallend goed idee.
-      </p>
 
       <div class="contact-links">
-        <a class="mail-link" href="#">STUUR EEN BERICHT ↗</a>
-        <a href="tel:+31611761993">06 1176 1993 ↗</a>
+        <a class="mail-link" href="#">STUUR EEN BERICHT</a>
+        <a href="tel:+31611761993">06 1176 1993</a>
       </div>
 
-      <span class="contact-j" aria-hidden="true">J.</span>
+      <span class="contact-monogram" aria-hidden="true">J.</span>
     </section>
   </main>
 
-  <footer class="footer">
+  <footer class="site-footer">
     <span>JORDY RIENSEMA</span>
     <span>© 2026</span>
-    <a href="https://www.instagram.com/jordyriensema/" target="_blank" rel="noopener">INSTAGRAM ↗</a>
-    <a href="#top">NAAR BOVEN ↑</a>
+    <a href="https://www.instagram.com/jordyriensema/" target="_blank" rel="noopener">INSTAGRAM</a>
+    <a href="#top">NAAR BOVEN</a>
   </footer>
 
   <script>
-    const intro = document.getElementById("intro");
-    const skipIntro = document.getElementById("skip-intro");
-
-    function closeIntro() {
-      if (!intro) return;
-      intro.classList.add("is-hidden");
-      window.setTimeout(() => intro.remove(), 700);
-    }
-
-    window.setTimeout(closeIntro, 1800);
-    skipIntro.addEventListener("click", closeIntro);
+    const first = "jordyrien";
+    const host = "hotmail.com";
 
     document.querySelectorAll(".mail-link").forEach((link) => {
-      const first = "jordyrien";
-      const host = "hotmail.com";
       link.href = `mailto:${first}@${host}?subject=Boeking%20Jordy%20Riensema`;
     });
   </script>
